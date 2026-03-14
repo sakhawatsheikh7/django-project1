@@ -1,0 +1,16 @@
+from django.db import models
+
+class studentModel(models.Model):
+    student_name = models.CharField(max_length=150)
+    address      = models.TextField()
+    mobile_number = models.CharField(max_length=150)
+    nid           = models.CharField(max_length=150)  
+
+
+class EmployeeModel(models.Model):
+    Employee_name = models.CharField(max_length=150)
+    address       = models.TextField()
+    mobile_number = models.CharField(max_length=150)
+    Designation   = models.CharField(max_length=150)
+
+# Create your models here.
